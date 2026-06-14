@@ -1,0 +1,10 @@
+# Replacement mode is always dynamic:
+# each matched word is replaced with the same number of "*" characters.
+
+block-web-urls:
+  enabled: false
+  bypass-permission: hippochatfilter.bypass.weburls
+
+wordlist:
+  - https://raw.githubusercontent.com/dablelv/dirty-cnwords/master/curse/all.txt
+  - https://raw.githubusercontent.com/coffee-and-fun/google-profanity-words/main/data/en.txt

@@ -1,0 +1,22 @@
+name: HippoChatFilter
+version: '${version}'
+
+main: net.mwtw.hippoChatFilter.Core
+api-version: '1.21'
+load: STARTUP
+commands:
+  hchat:
+    description: Manage HippoChatFilter
+    usage: /hchat <reload|add|remove|list>
+    permission: hippochatfilter.admin
+  hippochatfilter:
+    description: Alias for hchat
+    usage: /hippochatfilter <reload|add|remove|list>
+    permission: hippochatfilter.admin
+permissions:
+  hippochatfilter.admin:
+    description: Allows managing chat filter words and reloading config
+    default: op
+  hippochatfilter.bypass.weburls:
+    description: Allows sending web URLs when URL blocking is enabled
+    default: op
